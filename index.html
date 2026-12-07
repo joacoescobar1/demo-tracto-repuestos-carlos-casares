@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Tracto Repuestos · Portal de clientes</title>
+  <meta name="description" content="Demo de Nodo Ventas para Tracto Repuestos, repuestos y tecnología para el agro en Carlos Casares: portal de clientes con lista de precios y pedido. Productos y precios de ejemplo.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#0E3B43">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <a class="skip" href="#login">Saltar al ingreso</a>
+  <div class="landing">
+    <section class="landing-photo on-dark">
+      
+      <div class="landing-top">
+        <a class="brand" href="index.html">
+          <img class="brand-logo-sq" src="img/brand/logo.jpg" alt="Logo de Tracto Repuestos"><span><b>Tracto Repuestos</b><small>repuestos y tecnología para el agro</small></span>
+        </a>
+        <a class="demo-tag" href="oferta/" title="Sitio demo hecho por Nodo Ventas">Demo</a>
+      </div>
+        <div class="landing-copy">
+        <h1>Tu lista de precios, al día y a un toque.</h1>
+        <p>Entrá con tu usuario y mirá el precio de tu cuenta, con código y marca. Armá el pedido y mandalo por WhatsApp sin esperar que te pasen la lista.</p>
+        <ul class="landing-facts">
+          <li>Precio según tu cuenta</li>
+          <li>Más de 50 productos de ejemplo</li>
+          <li>Pedido por WhatsApp</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="landing-form" id="login">
+      <div class="login-card">
+        <h2>Ingresar</h2>
+        <p class="hint">Portal de clientes de Tracto Repuestos.</p>
+        <form id="login-form" novalidate>
+          <label for="usuario">Usuario</label>
+          <input class="field" id="usuario" name="usuario" autocomplete="username" autocapitalize="none" required>
+          <label for="password">Contraseña</label>
+          <input class="field" id="password" name="password" type="password" autocomplete="current-password" required>
+          <p class="err" id="login-err" role="alert"></p>
+          <button class="btn btn-primary" type="submit">Entrar al portal</button>
+        </form>
+        <div class="demo-users">
+          <p>Cuentas de prueba (contraseña <b>demo</b>). Tocá una para completar:</p>
+          <div class="chips">
+            <button class="chip" type="button" data-user="taller"><b>taller</b><span>Lista taller · −18%</span></button>
+            <button class="chip" type="button" data-user="mayorista"><b>mayorista</b><span>Lista mayorista · −32%</span></button>
+            <button class="chip" type="button" data-user="admin"><b>admin</b><span>Panel del dueño</span></button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <main>
+    <section class="band">
+      <div class="wrap">
+        <div class="band-head">
+          <h2>El mismo filtro, tres precios</h2>
+          <p>Cada cliente ve solo su lista. El mostrador paga precio de lista; el taller y el mayorista, el descuento que les corresponde.</p>
+        </div>
+        <div class="compare">
+          <figure class="compare-photo" style="margin:0">
+            
+            <figcaption><b id="cmp-name">Filtro de aceite 1.6 16v</b><span id="cmp-code">FIL-ACE-160 · FiltroSur</span></figcaption>
+          </figure>
+          <div class="tiers">
+            <div class="tier t-c"><div><div class="tier-name"><i></i>Mostrador</div><div class="who">Consumidor final</div></div><div><div class="amt" id="cmp-c">$8.500</div><div class="off">Precio de lista</div></div></div>
+            <div class="tier t-t"><div><div class="tier-name"><i></i>Taller</div><div class="who">Cuenta taller</div></div><div><div class="amt" id="cmp-t">$6.970</div><div class="off">18% menos</div></div></div>
+            <div class="tier t-m"><div><div class="tier-name"><i></i>Mayorista</div><div class="who">Cuenta mayorista</div></div><div><div class="amt" id="cmp-m">$5.780</div><div class="off">32% menos</div></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" style="padding-top:0">
+      <div class="wrap">
+        <div class="band-head"><h2>Cuatro rubros, un solo pedido</h2><p>Buscá por código, nombre o marca, o filtrá por rubro.</p></div>
+        <div class="rubros">
+          <div class="rubro"><div><h3>Autopartes</h3><span>Filtros, frenos, correas, baterías</span></div></div>
+          <div class="rubro"><div><h3>Moto</h3><span>Transmisión, frenos, cubiertas</span></div></div>
+          <div class="rubro"><div><h3>Agro</h3><span>Correas, hidráulica, rodamientos</span></div></div>
+          <div class="rubro"><div><h3>Ferretería</h3><span>Bulonería, precintos, insumos</span></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" style="padding-top:0">
+      <div class="wrap">
+        <div class="how">
+          <article><b>1</b><h3>Entrás con tu usuario</h3><p>El negocio te da de alta y te asigna tu lista. Nadie ve el precio de otra cuenta.</p></article>
+          <article><b>2</b><h3>Armás el pedido</h3><p>Con foto, código y marca. El total se calcula con tu precio.</p></article>
+          <article><b>3</b><h3>Lo mandás por WhatsApp</h3><p>El pedido llega ordenado al mostrador, listo para preparar.</p></article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap">
+      <div><b style="color:#fff;font-family:var(--display);font-size:22px">Tracto Repuestos</b><p style="margin-top:4px">Portal de clientes</p></div>
+      <div class="made-by">
+        <span>Portal demo diseñado por</span>
+        <a href="oferta/" aria-label="Nodo Ventas, ver la oferta"><img src="img/nodo/nodo-ventas-logo-blanco.svg" alt="Nodo Ventas" width="146" height="24"></a>
+        <a class="link" href="oferta/">Quiero un portal así para mi negocio</a>
+      </div>
+      <p class="legal">Demo armada por Nodo Ventas para Tracto Repuestos; no es su sitio oficial. Productos, marcas y precios son de ejemplo. Imágenes: de sus redes públicas (ver <a href="CREDITS.md">créditos</a>).</p>
+    </div>
+  </footer>
+  <script src="js/products.js"></script>
+  <script src="js/core.js"></script>
+  <script src="js/login.js"></script>
+</body>
+</html>
